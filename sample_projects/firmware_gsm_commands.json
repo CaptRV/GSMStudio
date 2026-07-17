@@ -1,0 +1,1514 @@
+{
+  "meta": {
+    "app_version": "1.0.0",
+    "schema_version": 1,
+    "project_name": "ESP_Tracker GSM Firmware (gsm_commands.c)",
+    "description": "Reverse-engineered from gsm/gsm_commands.c gsm_cmd[] array. Array declaration order used as the ID order (does not match the _modem_state enum's numeric values -- 7 enum members (cip_status_state, Health_Packet_shut_state, pre_apn_cmd_state, secondary_tcp_connect_state, secondary_getting_gprs_sending_arrow_state, secondary_send_data_accept_state, send_quick_send_en_state) have no array entry and are omitted as unused/dead).",
+    "created": "2026-07-08T17:48:38+00:00",
+    "modified": "2026-07-08T17:48:38+00:00"
+  },
+  "libraries": {
+    "commands": [
+      {
+        "id": 0,
+        "string": "ATE0\r",
+        "description": ""
+      },
+      {
+        "id": 1,
+        "string": "AT+CBATRANG=1,4600,3300,4500,3400\r",
+        "description": ""
+      },
+      {
+        "id": 2,
+        "string": "ATS0=3\r",
+        "description": ""
+      },
+      {
+        "id": 3,
+        "string": "AT+CMIC=0,12\r",
+        "description": ""
+      },
+      {
+        "id": 4,
+        "string": "AT+CLVL=99\r",
+        "description": ""
+      },
+      {
+        "id": 5,
+        "string": "AT+CUSD=1\r",
+        "description": ""
+      },
+      {
+        "id": 6,
+        "string": "AT+CPIN?\r",
+        "description": ""
+      },
+      {
+        "id": 7,
+        "string": "AT+CSMP=17,167,0,0\r",
+        "description": ""
+      },
+      {
+        "id": 8,
+        "string": "AT+CGSMS=1\r",
+        "description": ""
+      },
+      {
+        "id": 9,
+        "string": "AT+CPMS=\"SM_P\",\"SM_P\",\"SM_P\"\r",
+        "description": ""
+      },
+      {
+        "id": 10,
+        "string": "AT&W\r",
+        "description": ""
+      },
+      {
+        "id": 11,
+        "string": "AT+CREG=0\r",
+        "description": ""
+      },
+      {
+        "id": 12,
+        "string": "AT+CMGF=1\r",
+        "description": ""
+      },
+      {
+        "id": 13,
+        "string": "AT+CREG?\r",
+        "description": ""
+      },
+      {
+        "id": 14,
+        "string": "AT+CGREG?\r",
+        "description": ""
+      },
+      {
+        "id": 15,
+        "string": "AT+CCID\r",
+        "description": ""
+      },
+      {
+        "id": 16,
+        "string": "AT+CSPN?\r",
+        "description": ""
+      },
+      {
+        "id": 17,
+        "string": "AT+CENG=3,1\r",
+        "description": ""
+      },
+      {
+        "id": 18,
+        "string": "AT+CSQ\r",
+        "description": ""
+      },
+      {
+        "id": 19,
+        "string": "AT+COPS?\r",
+        "description": ""
+      },
+      {
+        "id": 20,
+        "string": "AT+CENG?\r",
+        "description": ""
+      },
+      {
+        "id": 21,
+        "string": "AT+CPMS?\r",
+        "description": ""
+      },
+      {
+        "id": 22,
+        "string": "AT+CMGDA=\"DEL ALL\"\r",
+        "description": ""
+      },
+      {
+        "id": 23,
+        "string": "AT+CMTE?\r",
+        "description": ""
+      },
+      {
+        "id": 24,
+        "string": "AT+CGATT=1\r",
+        "description": ""
+      },
+      {
+        "id": 25,
+        "string": "AT+CIPSHUT\r",
+        "description": ""
+      },
+      {
+        "id": 26,
+        "string": "AT+SAPBR=0,1\r",
+        "description": ""
+      },
+      {
+        "id": 27,
+        "string": "AT+HTTPTERM\r",
+        "description": ""
+      },
+      {
+        "id": 28,
+        "string": "\u001a\u001a",
+        "description": ""
+      },
+      {
+        "id": 29,
+        "string": "AT+CIPMUX=1\r",
+        "description": ""
+      },
+      {
+        "id": 30,
+        "string": "AT+CPAS\r",
+        "description": ""
+      },
+      {
+        "id": 31,
+        "string": "AT+SAPBR=3,1,\"Contype\",\"GPRS\"\r",
+        "description": ""
+      },
+      {
+        "id": 32,
+        "string": "AT+CIICR\r",
+        "description": ""
+      },
+      {
+        "id": 33,
+        "string": "AT+CIFSR\r",
+        "description": ""
+      },
+      {
+        "id": 34,
+        "string": "AT+SAPBR=1,1\r",
+        "description": ""
+      },
+      {
+        "id": 35,
+        "string": "AT+SAPBR=2,1\r",
+        "description": ""
+      },
+      {
+        "id": 36,
+        "string": "AT+HTTPINIT\r",
+        "description": ""
+      },
+      {
+        "id": 37,
+        "string": "AT+HTTPPARA=\"CID\",1\r",
+        "description": ""
+      },
+      {
+        "id": 38,
+        "string": "AT+HTTPACTION=0\r",
+        "description": ""
+      },
+      {
+        "id": 39,
+        "string": "AT+HTTPREAD=1,250\r",
+        "description": ""
+      },
+      {
+        "id": 40,
+        "string": "AT+CFUN=0\r",
+        "description": ""
+      },
+      {
+        "id": 41,
+        "string": "AT+CFUN=1\r",
+        "description": ""
+      }
+    ],
+    "responses": [
+      {
+        "id": 0,
+        "string": "OK",
+        "description": ""
+      },
+      {
+        "id": 1,
+        "string": "CPIN: READY",
+        "description": ""
+      },
+      {
+        "id": 2,
+        "string": "+CENG: 3,1",
+        "description": ""
+      },
+      {
+        "id": 3,
+        "string": ">",
+        "description": ""
+      },
+      {
+        "id": 4,
+        "string": "+CMGS",
+        "description": ""
+      },
+      {
+        "id": 5,
+        "string": "SHUT OK",
+        "description": ""
+      },
+      {
+        "id": 6,
+        "string": "+CPAS: 0",
+        "description": ""
+      },
+      {
+        "id": 7,
+        "string": ".",
+        "description": ""
+      },
+      {
+        "id": 8,
+        "string": "+HTTPACTION: 0,200",
+        "description": ""
+      },
+      {
+        "id": 9,
+        "string": "address>",
+        "description": ""
+      }
+    ],
+    "operations": [
+      {
+        "index": 0,
+        "name": "no_task",
+        "description": ""
+      },
+      {
+        "index": 1,
+        "name": "network_reg_state_fun",
+        "description": ""
+      },
+      {
+        "index": 2,
+        "name": "gprs_regis_check_state_fun",
+        "description": ""
+      },
+      {
+        "index": 3,
+        "name": "fetch_mobile_number_state_fun",
+        "description": ""
+      },
+      {
+        "index": 4,
+        "name": "eng_para_fetch_state_fun",
+        "description": ""
+      },
+      {
+        "index": 5,
+        "name": "sms_check_state_fun",
+        "description": ""
+      },
+      {
+        "index": 6,
+        "name": "read_sms_state_fun",
+        "description": ""
+      },
+      {
+        "index": 7,
+        "name": "delete_sms_state_fun",
+        "description": ""
+      },
+      {
+        "index": 8,
+        "name": "getting_sms_sending_arrow_state_fun",
+        "description": ""
+      },
+      {
+        "index": 9,
+        "name": "send_sms_state_fun",
+        "description": ""
+      },
+      {
+        "index": 10,
+        "name": "get_temp_state_fun",
+        "description": ""
+      },
+      {
+        "index": 11,
+        "name": "shut_state_fun",
+        "description": ""
+      },
+      {
+        "index": 12,
+        "name": "gsm_available_state_fun",
+        "description": ""
+      },
+      {
+        "index": 13,
+        "name": "config_bearer_profile_state_fun",
+        "description": ""
+      },
+      {
+        "index": 14,
+        "name": "gsm_dial_alert_number_state_fun",
+        "description": ""
+      },
+      {
+        "index": 15,
+        "name": "apn_un_pw_set_command_state_fun",
+        "description": ""
+      },
+      {
+        "index": 16,
+        "name": "enable_fast_data_sending_state_fun",
+        "description": ""
+      },
+      {
+        "index": 17,
+        "name": "prepare_url_for_http_session_fun",
+        "description": ""
+      },
+      {
+        "index": 18,
+        "name": "tcp_connect_state_fun",
+        "description": ""
+      },
+      {
+        "index": 19,
+        "name": "getting_gprs_sending_arrow_state_fun",
+        "description": ""
+      },
+      {
+        "index": 20,
+        "name": "send_data_accept_state_fun",
+        "description": ""
+      }
+    ],
+    "response_checks": [
+      {
+        "index": 0,
+        "name": "default_check_res",
+        "description": ""
+      },
+      {
+        "index": 1,
+        "name": "no_task_res_fun",
+        "description": ""
+      },
+      {
+        "index": 2,
+        "name": "sim_register_command_state_res_fun",
+        "description": ""
+      },
+      {
+        "index": 3,
+        "name": "network_reg_state_res_fun",
+        "description": ""
+      },
+      {
+        "index": 4,
+        "name": "gprs_regis_check_state_res_fun",
+        "description": ""
+      },
+      {
+        "index": 5,
+        "name": "fetch_sim_imsi_state_res_fun",
+        "description": ""
+      },
+      {
+        "index": 6,
+        "name": "check_sim_operator_state_res_fun",
+        "description": ""
+      },
+      {
+        "index": 7,
+        "name": "fetch_mobile_number_state_res_fun",
+        "description": ""
+      },
+      {
+        "index": 8,
+        "name": "signal_strength_check_state_res_fun",
+        "description": ""
+      },
+      {
+        "index": 9,
+        "name": "operator_check_state_res_fun",
+        "description": ""
+      },
+      {
+        "index": 10,
+        "name": "eng_para_fetch_state_res_fun",
+        "description": ""
+      },
+      {
+        "index": 11,
+        "name": "sms_check_state_res_fun",
+        "description": ""
+      },
+      {
+        "index": 12,
+        "name": "read_sms_state_res_fun",
+        "description": ""
+      },
+      {
+        "index": 13,
+        "name": "get_temp_state_res_fun",
+        "description": ""
+      },
+      {
+        "index": 14,
+        "name": "gsm_available_state_res_fun",
+        "description": ""
+      },
+      {
+        "index": 15,
+        "name": "tower_connection_state_res_fun",
+        "description": ""
+      },
+      {
+        "index": 16,
+        "name": "tcp_connect_state_res_fun",
+        "description": ""
+      },
+      {
+        "index": 17,
+        "name": "getting_gprs_sending_arrow_state_res_fun",
+        "description": ""
+      },
+      {
+        "index": 18,
+        "name": "send_data_accept_state_res_fun",
+        "description": ""
+      }
+    ],
+    "variables": []
+  },
+  "state_machine": {
+    "entry_state_id": 0,
+    "states": [
+      {
+        "id": 0,
+        "name": "echo_off_set_state",
+        "command_id": 0,
+        "response_id": 0,
+        "operation_index": 0,
+        "response_check_index": 0,
+        "next_success_id": 1,
+        "next_failure_id": 0,
+        "retry_count": 5,
+        "timeout_sec": 2,
+        "delay_ms": 200,
+        "max_response_length": 4,
+        "min_response_length": 2,
+        "restart_count": 30,
+        "restart_flag": true,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 1,
+        "name": "voltage_level_set_state",
+        "command_id": 1,
+        "response_id": 0,
+        "operation_index": 0,
+        "response_check_index": 1,
+        "next_success_id": 2,
+        "next_failure_id": 2,
+        "retry_count": 1,
+        "timeout_sec": 2,
+        "delay_ms": 100,
+        "max_response_length": 1,
+        "min_response_length": 1,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 2,
+        "name": "config_auto_call_pickup_state",
+        "command_id": 2,
+        "response_id": 0,
+        "operation_index": 0,
+        "response_check_index": 0,
+        "next_success_id": 3,
+        "next_failure_id": 3,
+        "retry_count": 2,
+        "timeout_sec": 1,
+        "delay_ms": 100,
+        "max_response_length": 4,
+        "min_response_length": 2,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 3,
+        "name": "set_mic_level_state",
+        "command_id": 3,
+        "response_id": 0,
+        "operation_index": 0,
+        "response_check_index": 0,
+        "next_success_id": 4,
+        "next_failure_id": 4,
+        "retry_count": 2,
+        "timeout_sec": 1,
+        "delay_ms": 100,
+        "max_response_length": 4,
+        "min_response_length": 2,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 4,
+        "name": "set_audio_level_state",
+        "command_id": 4,
+        "response_id": 0,
+        "operation_index": 0,
+        "response_check_index": 0,
+        "next_success_id": 5,
+        "next_failure_id": 5,
+        "retry_count": 2,
+        "timeout_sec": 1,
+        "delay_ms": 100,
+        "max_response_length": 4,
+        "min_response_length": 2,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 5,
+        "name": "activate_ussd_msg_state",
+        "command_id": 5,
+        "response_id": 0,
+        "operation_index": 0,
+        "response_check_index": 0,
+        "next_success_id": 6,
+        "next_failure_id": 6,
+        "retry_count": 2,
+        "timeout_sec": 1,
+        "delay_ms": 100,
+        "max_response_length": 4,
+        "min_response_length": 2,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 6,
+        "name": "sim_ready_check_state",
+        "command_id": 6,
+        "response_id": 1,
+        "operation_index": 0,
+        "response_check_index": 0,
+        "next_success_id": 7,
+        "next_failure_id": 0,
+        "retry_count": 10,
+        "timeout_sec": 2,
+        "delay_ms": 200,
+        "max_response_length": 35,
+        "min_response_length": 6,
+        "restart_count": 30,
+        "restart_flag": true,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 7,
+        "name": "set_sms_text_mode_parameters",
+        "command_id": 7,
+        "response_id": 0,
+        "operation_index": 0,
+        "response_check_index": 0,
+        "next_success_id": 8,
+        "next_failure_id": 8,
+        "retry_count": 3,
+        "timeout_sec": 2,
+        "delay_ms": 200,
+        "max_response_length": 4,
+        "min_response_length": 2,
+        "restart_count": 30,
+        "restart_flag": true,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 8,
+        "name": "select_services_for_mo_sms_messages",
+        "command_id": 8,
+        "response_id": 0,
+        "operation_index": 0,
+        "response_check_index": 0,
+        "next_success_id": 9,
+        "next_failure_id": 9,
+        "retry_count": 3,
+        "timeout_sec": 2,
+        "delay_ms": 200,
+        "max_response_length": 4,
+        "min_response_length": 2,
+        "restart_count": 30,
+        "restart_flag": true,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 9,
+        "name": "save_sms_in_sim_memory_state",
+        "command_id": 9,
+        "response_id": 0,
+        "operation_index": 0,
+        "response_check_index": 1,
+        "next_success_id": 10,
+        "next_failure_id": 10,
+        "retry_count": 3,
+        "timeout_sec": 2,
+        "delay_ms": 200,
+        "max_response_length": 4,
+        "min_response_length": 2,
+        "restart_count": 30,
+        "restart_flag": true,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 10,
+        "name": "save_gsm_config_state",
+        "command_id": 10,
+        "response_id": 0,
+        "operation_index": 0,
+        "response_check_index": 0,
+        "next_success_id": 11,
+        "next_failure_id": 11,
+        "retry_count": 3,
+        "timeout_sec": 2,
+        "delay_ms": 200,
+        "max_response_length": 4,
+        "min_response_length": 2,
+        "restart_count": 30,
+        "restart_flag": true,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 11,
+        "name": "sim_register_command_state",
+        "command_id": 11,
+        "response_id": 0,
+        "operation_index": 0,
+        "response_check_index": 2,
+        "next_success_id": 12,
+        "next_failure_id": 0,
+        "retry_count": 2,
+        "timeout_sec": 2,
+        "delay_ms": 200,
+        "max_response_length": 20,
+        "min_response_length": 4,
+        "restart_count": 30,
+        "restart_flag": true,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 12,
+        "name": "sms_set_text_mode_state",
+        "command_id": 12,
+        "response_id": 0,
+        "operation_index": 0,
+        "response_check_index": 0,
+        "next_success_id": 13,
+        "next_failure_id": 6,
+        "retry_count": 5,
+        "timeout_sec": 2,
+        "delay_ms": 200,
+        "max_response_length": 30,
+        "min_response_length": 2,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 13,
+        "name": "ntwork_regis_check_state",
+        "command_id": 13,
+        "response_id": null,
+        "operation_index": 1,
+        "response_check_index": 3,
+        "next_success_id": 49,
+        "next_failure_id": 0,
+        "retry_count": 10,
+        "timeout_sec": 1,
+        "delay_ms": 200,
+        "max_response_length": 30,
+        "min_response_length": 2,
+        "restart_count": 75,
+        "restart_flag": true,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 14,
+        "name": "gprs_regis_check_state",
+        "command_id": 14,
+        "response_id": null,
+        "operation_index": 2,
+        "response_check_index": 4,
+        "next_success_id": 15,
+        "next_failure_id": 15,
+        "retry_count": 5,
+        "timeout_sec": 2,
+        "delay_ms": 500,
+        "max_response_length": 30,
+        "min_response_length": 2,
+        "restart_count": 25,
+        "restart_flag": true,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 15,
+        "name": "fetch_sim_imsi_state",
+        "command_id": 15,
+        "response_id": null,
+        "operation_index": 0,
+        "response_check_index": 5,
+        "next_success_id": 16,
+        "next_failure_id": 16,
+        "retry_count": 3,
+        "timeout_sec": 20,
+        "delay_ms": 200,
+        "max_response_length": 35,
+        "min_response_length": 2,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": true,
+        "description": ""
+      },
+      {
+        "id": 16,
+        "name": "check_sim_operator_state",
+        "command_id": 16,
+        "response_id": null,
+        "operation_index": 0,
+        "response_check_index": 6,
+        "next_success_id": 18,
+        "next_failure_id": 18,
+        "retry_count": 3,
+        "timeout_sec": 20,
+        "delay_ms": 200,
+        "max_response_length": 90,
+        "min_response_length": 2,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": true,
+        "description": ""
+      },
+      {
+        "id": 17,
+        "name": "fetch_mobile_number_state",
+        "command_id": null,
+        "response_id": 0,
+        "operation_index": 3,
+        "response_check_index": 7,
+        "next_success_id": 18,
+        "next_failure_id": 18,
+        "retry_count": 2,
+        "timeout_sec": 30,
+        "delay_ms": 1000,
+        "max_response_length": 300,
+        "min_response_length": 250,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": true,
+        "description": ""
+      },
+      {
+        "id": 18,
+        "name": "set_eng_para_on",
+        "command_id": 17,
+        "response_id": 0,
+        "operation_index": 0,
+        "response_check_index": 0,
+        "next_success_id": 19,
+        "next_failure_id": 19,
+        "retry_count": 2,
+        "timeout_sec": 1,
+        "delay_ms": 200,
+        "max_response_length": 4,
+        "min_response_length": 2,
+        "restart_count": 25,
+        "restart_flag": false,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 19,
+        "name": "signal_strength_check_state",
+        "command_id": 18,
+        "response_id": 0,
+        "operation_index": 0,
+        "response_check_index": 8,
+        "next_success_id": 20,
+        "next_failure_id": 20,
+        "retry_count": 2,
+        "timeout_sec": 4,
+        "delay_ms": 200,
+        "max_response_length": 30,
+        "min_response_length": 4,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": true,
+        "description": ""
+      },
+      {
+        "id": 20,
+        "name": "operator_check_state",
+        "command_id": 19,
+        "response_id": 0,
+        "operation_index": 0,
+        "response_check_index": 9,
+        "next_success_id": 21,
+        "next_failure_id": 21,
+        "retry_count": 2,
+        "timeout_sec": 2,
+        "delay_ms": 200,
+        "max_response_length": 80,
+        "min_response_length": 6,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 21,
+        "name": "eng_para_fetch_state",
+        "command_id": 20,
+        "response_id": 2,
+        "operation_index": 4,
+        "response_check_index": 10,
+        "next_success_id": 22,
+        "next_failure_id": 22,
+        "retry_count": 2,
+        "timeout_sec": 3,
+        "delay_ms": 200,
+        "max_response_length": 220,
+        "min_response_length": 10,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 22,
+        "name": "sms_check_state",
+        "command_id": 21,
+        "response_id": null,
+        "operation_index": 5,
+        "response_check_index": 11,
+        "next_success_id": 13,
+        "next_failure_id": 30,
+        "retry_count": 2,
+        "timeout_sec": 1,
+        "delay_ms": 200,
+        "max_response_length": 4,
+        "min_response_length": 2,
+        "restart_count": 25,
+        "restart_flag": true,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 23,
+        "name": "read_sms_state",
+        "command_id": null,
+        "response_id": null,
+        "operation_index": 6,
+        "response_check_index": 12,
+        "next_success_id": 24,
+        "next_failure_id": 24,
+        "retry_count": 3,
+        "timeout_sec": 20,
+        "delay_ms": 200,
+        "max_response_length": 250,
+        "min_response_length": 5,
+        "restart_count": 25,
+        "restart_flag": true,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 24,
+        "name": "delete_sms_state",
+        "command_id": 22,
+        "response_id": 0,
+        "operation_index": 7,
+        "response_check_index": 0,
+        "next_success_id": 25,
+        "next_failure_id": 6,
+        "retry_count": 3,
+        "timeout_sec": 5,
+        "delay_ms": 200,
+        "max_response_length": 6,
+        "min_response_length": 2,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 25,
+        "name": "getting_sms_sending_arrow_state",
+        "command_id": null,
+        "response_id": 3,
+        "operation_index": 8,
+        "response_check_index": 0,
+        "next_success_id": 26,
+        "next_failure_id": 0,
+        "retry_count": 2,
+        "timeout_sec": 30,
+        "delay_ms": 200,
+        "max_response_length": 10,
+        "min_response_length": 2,
+        "restart_count": 20,
+        "restart_flag": false,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 26,
+        "name": "send_sms_state",
+        "command_id": null,
+        "response_id": 4,
+        "operation_index": 9,
+        "response_check_index": 0,
+        "next_success_id": 22,
+        "next_failure_id": 25,
+        "retry_count": 1,
+        "timeout_sec": 30,
+        "delay_ms": 200,
+        "max_response_length": 10,
+        "min_response_length": 4,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 27,
+        "name": "get_temperature_state",
+        "command_id": 23,
+        "response_id": null,
+        "operation_index": 10,
+        "response_check_index": 13,
+        "next_success_id": 13,
+        "next_failure_id": 13,
+        "retry_count": 2,
+        "timeout_sec": 5,
+        "delay_ms": 200,
+        "max_response_length": 20,
+        "min_response_length": 6,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 28,
+        "name": "gprs_available_on_sim_check_state",
+        "command_id": 24,
+        "response_id": 0,
+        "operation_index": 0,
+        "response_check_index": 0,
+        "next_success_id": 29,
+        "next_failure_id": 34,
+        "retry_count": 5,
+        "timeout_sec": 5,
+        "delay_ms": 200,
+        "max_response_length": 10,
+        "min_response_length": 2,
+        "restart_count": 3,
+        "restart_flag": false,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 29,
+        "name": "shut_state",
+        "command_id": 25,
+        "response_id": 5,
+        "operation_index": 11,
+        "response_check_index": 0,
+        "next_success_id": 22,
+        "next_failure_id": 0,
+        "retry_count": 5,
+        "timeout_sec": 20,
+        "delay_ms": 200,
+        "max_response_length": 15,
+        "min_response_length": 4,
+        "restart_count": 20,
+        "restart_flag": true,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 30,
+        "name": "close_gprs_context_state",
+        "command_id": 26,
+        "response_id": 0,
+        "operation_index": 0,
+        "response_check_index": 0,
+        "next_success_id": 31,
+        "next_failure_id": 31,
+        "retry_count": 1,
+        "timeout_sec": 5,
+        "delay_ms": 500,
+        "max_response_length": 5,
+        "min_response_length": 3,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 31,
+        "name": "terminate_http_services_state",
+        "command_id": 27,
+        "response_id": 0,
+        "operation_index": 0,
+        "response_check_index": 0,
+        "next_success_id": 32,
+        "next_failure_id": 32,
+        "retry_count": 1,
+        "timeout_sec": 5,
+        "delay_ms": 200,
+        "max_response_length": 5,
+        "min_response_length": 3,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 32,
+        "name": "hang_arrow_check_state",
+        "command_id": 28,
+        "response_id": null,
+        "operation_index": 0,
+        "response_check_index": 1,
+        "next_success_id": 33,
+        "next_failure_id": 33,
+        "retry_count": 1,
+        "timeout_sec": 1,
+        "delay_ms": 100,
+        "max_response_length": 1,
+        "min_response_length": 1,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 33,
+        "name": "cipmux_mode_state",
+        "command_id": 29,
+        "response_id": 0,
+        "operation_index": 0,
+        "response_check_index": 0,
+        "next_success_id": 34,
+        "next_failure_id": 29,
+        "retry_count": 3,
+        "timeout_sec": 5,
+        "delay_ms": 400,
+        "max_response_length": 15,
+        "min_response_length": 3,
+        "restart_count": 10,
+        "restart_flag": true,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 34,
+        "name": "gsm_free_check_state",
+        "command_id": 30,
+        "response_id": 6,
+        "operation_index": 12,
+        "response_check_index": 14,
+        "next_success_id": 35,
+        "next_failure_id": 29,
+        "retry_count": 15,
+        "timeout_sec": 2,
+        "delay_ms": 500,
+        "max_response_length": 15,
+        "min_response_length": 2,
+        "restart_count": 25,
+        "restart_flag": true,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 35,
+        "name": "set_bearer_profile_state",
+        "command_id": 31,
+        "response_id": 0,
+        "operation_index": 0,
+        "response_check_index": 0,
+        "next_success_id": 36,
+        "next_failure_id": 36,
+        "retry_count": 3,
+        "timeout_sec": 5,
+        "delay_ms": 200,
+        "max_response_length": 5,
+        "min_response_length": 2,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 36,
+        "name": "config_bearer_profile_state",
+        "command_id": null,
+        "response_id": 0,
+        "operation_index": 13,
+        "response_check_index": 0,
+        "next_success_id": 38,
+        "next_failure_id": 29,
+        "retry_count": 3,
+        "timeout_sec": 5,
+        "delay_ms": 200,
+        "max_response_length": 5,
+        "min_response_length": 2,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 37,
+        "name": "gsm_dial_alert_number_state",
+        "command_id": null,
+        "response_id": 0,
+        "operation_index": 14,
+        "response_check_index": 0,
+        "next_success_id": 34,
+        "next_failure_id": 34,
+        "retry_count": 1,
+        "timeout_sec": 10,
+        "delay_ms": 10000,
+        "max_response_length": 15,
+        "min_response_length": 2,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 38,
+        "name": "apn_un_pw_set_command_state",
+        "command_id": null,
+        "response_id": 0,
+        "operation_index": 15,
+        "response_check_index": 0,
+        "next_success_id": 39,
+        "next_failure_id": 29,
+        "retry_count": 3,
+        "timeout_sec": 10,
+        "delay_ms": 200,
+        "max_response_length": 10,
+        "min_response_length": 3,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 39,
+        "name": "tower_connection_state",
+        "command_id": 32,
+        "response_id": 0,
+        "operation_index": 0,
+        "response_check_index": 15,
+        "next_success_id": 40,
+        "next_failure_id": 29,
+        "retry_count": 2,
+        "timeout_sec": 30,
+        "delay_ms": 500,
+        "max_response_length": 10,
+        "min_response_length": 2,
+        "restart_count": 25,
+        "restart_flag": true,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 40,
+        "name": "local_ip_fetch_state",
+        "command_id": 33,
+        "response_id": 7,
+        "operation_index": 0,
+        "response_check_index": 0,
+        "next_success_id": 41,
+        "next_failure_id": 29,
+        "retry_count": 2,
+        "timeout_sec": 6,
+        "delay_ms": 500,
+        "max_response_length": 20,
+        "min_response_length": 3,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 41,
+        "name": "enable_fast_data_sending_state",
+        "command_id": null,
+        "response_id": 0,
+        "operation_index": 16,
+        "response_check_index": 0,
+        "next_success_id": 42,
+        "next_failure_id": 29,
+        "retry_count": 2,
+        "timeout_sec": 5,
+        "delay_ms": 200,
+        "max_response_length": 20,
+        "min_response_length": 3,
+        "restart_count": 10,
+        "restart_flag": true,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 42,
+        "name": "open_gprs_context_state",
+        "command_id": 34,
+        "response_id": 0,
+        "operation_index": 0,
+        "response_check_index": 0,
+        "next_success_id": 43,
+        "next_failure_id": 29,
+        "retry_count": 2,
+        "timeout_sec": 10,
+        "delay_ms": 200,
+        "max_response_length": 5,
+        "min_response_length": 2,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 43,
+        "name": "query_gprs_context_state",
+        "command_id": 35,
+        "response_id": 7,
+        "operation_index": 0,
+        "response_check_index": 0,
+        "next_success_id": 49,
+        "next_failure_id": 29,
+        "retry_count": 2,
+        "timeout_sec": 5,
+        "delay_ms": 200,
+        "max_response_length": 5,
+        "min_response_length": 2,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 44,
+        "name": "init_http_service_state",
+        "command_id": 36,
+        "response_id": 0,
+        "operation_index": 0,
+        "response_check_index": 0,
+        "next_success_id": 45,
+        "next_failure_id": 45,
+        "retry_count": 1,
+        "timeout_sec": 30,
+        "delay_ms": 500,
+        "max_response_length": 20,
+        "min_response_length": 3,
+        "restart_count": 50,
+        "restart_flag": true,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 45,
+        "name": "set_param_for_http_session",
+        "command_id": 37,
+        "response_id": 0,
+        "operation_index": 0,
+        "response_check_index": 0,
+        "next_success_id": 46,
+        "next_failure_id": 29,
+        "retry_count": 3,
+        "timeout_sec": 10,
+        "delay_ms": 200,
+        "max_response_length": 20,
+        "min_response_length": 3,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 46,
+        "name": "prepare_url_for_http_session",
+        "command_id": null,
+        "response_id": 0,
+        "operation_index": 17,
+        "response_check_index": 0,
+        "next_success_id": 47,
+        "next_failure_id": 29,
+        "retry_count": 2,
+        "timeout_sec": 30,
+        "delay_ms": 200,
+        "max_response_length": 20,
+        "min_response_length": 3,
+        "restart_count": 50,
+        "restart_flag": true,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 47,
+        "name": "post_session_start_state",
+        "command_id": 38,
+        "response_id": 8,
+        "operation_index": 0,
+        "response_check_index": 0,
+        "next_success_id": 48,
+        "next_failure_id": 29,
+        "retry_count": 1,
+        "timeout_sec": 40,
+        "delay_ms": 500,
+        "max_response_length": 100,
+        "min_response_length": 7,
+        "restart_count": 20,
+        "restart_flag": true,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 48,
+        "name": "read_http_loc_data_state",
+        "command_id": 39,
+        "response_id": 9,
+        "operation_index": 0,
+        "response_check_index": 0,
+        "next_success_id": 49,
+        "next_failure_id": 29,
+        "retry_count": 2,
+        "timeout_sec": 40,
+        "delay_ms": 500,
+        "max_response_length": 300,
+        "min_response_length": 7,
+        "restart_count": 30,
+        "restart_flag": true,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 49,
+        "name": "tcp_connect_state",
+        "command_id": null,
+        "response_id": null,
+        "operation_index": 18,
+        "response_check_index": 16,
+        "next_success_id": 19,
+        "next_failure_id": 29,
+        "retry_count": 5,
+        "timeout_sec": 20,
+        "delay_ms": 200,
+        "max_response_length": 25,
+        "min_response_length": 8,
+        "restart_count": 60,
+        "restart_flag": true,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 50,
+        "name": "getting_gprs_sending_arrow_state",
+        "command_id": null,
+        "response_id": null,
+        "operation_index": 19,
+        "response_check_index": 17,
+        "next_success_id": 51,
+        "next_failure_id": 49,
+        "retry_count": 1,
+        "timeout_sec": 15,
+        "delay_ms": 100,
+        "max_response_length": 6,
+        "min_response_length": 2,
+        "restart_count": 5,
+        "restart_flag": true,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 51,
+        "name": "send_data_accept_state",
+        "command_id": null,
+        "response_id": 0,
+        "operation_index": 20,
+        "response_check_index": 18,
+        "next_success_id": 19,
+        "next_failure_id": 29,
+        "retry_count": 1,
+        "timeout_sec": 60,
+        "delay_ms": 3000,
+        "max_response_length": 20,
+        "min_response_length": 6,
+        "restart_count": 20,
+        "restart_flag": true,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 52,
+        "name": "gsm_rf_off_state",
+        "command_id": 40,
+        "response_id": 0,
+        "operation_index": 0,
+        "response_check_index": 0,
+        "next_success_id": 53,
+        "next_failure_id": 53,
+        "retry_count": 2,
+        "timeout_sec": 10,
+        "delay_ms": 5000,
+        "max_response_length": 15,
+        "min_response_length": 2,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": false,
+        "description": ""
+      },
+      {
+        "id": 53,
+        "name": "gsm_rf_on_state",
+        "command_id": 41,
+        "response_id": 0,
+        "operation_index": 0,
+        "response_check_index": 0,
+        "next_success_id": 0,
+        "next_failure_id": 0,
+        "retry_count": 2,
+        "timeout_sec": 10,
+        "delay_ms": 5000,
+        "max_response_length": 15,
+        "min_response_length": 2,
+        "restart_count": 30,
+        "restart_flag": false,
+        "preemptive_flag": false,
+        "description": ""
+      }
+    ]
+  },
+  "window_layout": {},
+  "validation_results": {}
+}
